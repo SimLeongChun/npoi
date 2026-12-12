@@ -198,6 +198,20 @@ directly.
     <br/>
       Project Lions Development GmbH
    </td>  
+    <td align="center">
+     <a href="https://github.com/Regnology"> 
+       <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/4505279d-3a00-463b-b017-fef66bf1ac08" />
+     </a>
+    <br/>
+      Regnology Germany GmbH
+   </td>
+    <td align="center">
+     <a href="https://github.com/coassoftwaresystems"> 
+       <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/44c856d9-76c8-4e85-b78d-f5c16431dd57" />
+     </a>
+    <br/>
+      COAS Software Systems
+   </td>
    </tr>
 </table>
 
@@ -226,6 +240,10 @@ directly.
 [@Gogich2000](https://github.com/Gogich2000)
 
 [@JacquesSeegers](https://github.com/JacquesSeegers)
+
+[@DigiBee-Ltd](https://github.com/DigiBee-Ltd)
+
+[Windber Research Institute](https://github.com/Windber-Research-Institute)
 
 Thank you to all sponsors supporting NPOI through GitHub Sponsors
 and other approved channels.
